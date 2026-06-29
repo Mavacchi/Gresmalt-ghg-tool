@@ -13,7 +13,7 @@
     "lint:no-dangerous-html": "! grep -r --include='*.jsx' --include='*.js' 'dangerouslySetInnerHTML' src/"
   },
   "dependencies": {
-    "@babel/core": "7.29.0",
+    "@babel/core": "8.0.1",
     "@babel/preset-react": "7.28.5",
     "@e965/xlsx": "0.20.3",
     "@supabase/supabase-js": "2.105.4",
